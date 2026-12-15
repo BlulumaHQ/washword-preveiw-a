@@ -75,7 +75,7 @@ const Footer = () => (
             <li><a href="tel:604-507-0829" className="hover:text-primary-foreground transition-colors">604-507-0829</a></li>
             <li>13231 72 Ave, Surrey BC</li>
           </ul>
-          <div className="mt-4 md:mt-5 flex gap-4">
+          <div className="mt-4 md:mt-5 flex flex-wrap gap-x-4 gap-y-2">
             <a href="https://www.facebook.com/canadawashworld" target="_blank" rel="noopener noreferrer" className="hover:text-primary-foreground transition-colors text-sm">Facebook</a>
             <a href="https://www.instagram.com/washworld.ca/" target="_blank" rel="noopener noreferrer" className="hover:text-primary-foreground transition-colors text-sm">Instagram</a>
             <a href="https://www.linkedin.com/company/washworld5/" target="_blank" rel="noopener noreferrer" className="hover:text-primary-foreground transition-colors text-sm">LinkedIn</a>
