@@ -8,8 +8,9 @@ import surreyImg from "@/assets/hero-surrey.webp";
 
 // H03 Kinetic Statement — one giant statement per slide.
 // Fixed header is h-16 / md:h-20, so the hero sits below it (mt) and the heights subtract it.
+// phone: 100svh-64-120 · tablet portrait: min(70svh,640) · laptop/desktop: min(80svh,750, 100svh-80-64), never <460.
 const HERO_H =
-  "h-[max(440px,min(560px,calc(100svh-184px)))] md:h-[min(70svh,640px)] lg:h-[max(480px,min(80svh,750px,calc(100svh-200px)))]";
+  "h-[max(440px,min(560px,calc(100svh-184px)))] md:h-[min(70svh,640px)] lg:h-[max(460px,min(80svh,750px,calc(100svh-144px)))]";
 
 type CopyProps = {
   eyebrow: string;
